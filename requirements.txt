@@ -1,0 +1,13 @@
+streamlit>=1.40
+pandas>=2.2
+requests>=2.32
+beautifulsoup4>=4.12
+reportlab>=4.2
+matplotlib>=3.9
+python-dotenv>=1.0
+ollama>=0.4
+google-api-python-client>=2.150
+google-auth>=2.35
+google-auth-oauthlib>=1.2
+google-auth-httplib2>=0.2
+schedule>=1.2
